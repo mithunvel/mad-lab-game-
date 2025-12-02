@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Mad Libs Roast</title>
+</head>
+<body>
+  <h1>Mad Libs english </h1>
+
+  <label>Enter a noun (a person name):
+    <input id="noun1">
+  </label><br>
+
+  <label>Enter an adjective (a good quality):
+    <input id="adjective1">
+  </label><br>
+
+  <label>Enter a verb (cool):
+    <input id="verb1">
+  </label><br>
+
+  <label>Enter a noun (a physical activity):
+    <input id="noun2">
+  </label><br>
+
+  <label>Enter a verb+ing (like cleaning):
+    <input id="verb2">
+  </label><br>
+
+  <label>Enter plural noun (living beings):
+    <input id="pluralnoun1">
+  </label><br>
+
+  <label>Enter a noun (funny):
+    <input id="noun3">
+  </label><br>
+
+  <label>Enter an adjective (a good emotion):
+    <input id="adjective2">
+  </label><br><br>
+
+  <button onclick="makeStory()">Create Story</button>
+
+  <p id="story"></p>
+
+  <script>
+    function makeStory() {
+      const noun1 = document.getElementById("noun1").value;
+      const adjective1 = document.getElementById("adjective1").value;
+      const verb1 = document.getElementById("verb1").value;
+      const noun2 = document.getElementById("noun2").value;
+      const verb2 = document.getElementById("verb2").value;
+      const pluralnoun1 = document.getElementById("pluralnoun1").value;
+      const noun3 = document.getElementById("noun3").value;
+      const adjective2 = document.getElementById("adjective2").value;
+
+      const result =
+        "My friend " + noun1 + " thinks they are the most " + adjective1 + " person in the world. " +
+        "Yesterday, they tried to " + verb1 + noun2 +
+        ", but end up " + verb2 + " on the floor. " +
+        "Everyone laughed so hard that even the " + pluralnoun1 + " couldn't stop. " +
+        "Now we all call them The Great " + noun3 +
+        " and they actually feel " + adjective2 + " about that.";
+
+      document.getElementById("story").innerText = result;
+    }
+  </script>
+</body>
+</html>
